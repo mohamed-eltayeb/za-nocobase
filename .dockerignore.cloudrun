@@ -1,0 +1,27 @@
+# dependencies
+node_modules
+
+# misc
+.DS_Store
+.env
+.env.e2e.example
+.env.example
+.env.perf.example
+.env.test.example
+.git
+.github
+.idea
+.vscode
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/packages/*/*/lib
+/packages/*/*/esm
+/packages/*/*/es
+/packages/*/*/dist
+/packages/*/*/node_modules
+/storage/app-dev
+**/.umi
+**/.umi-production
+*.sqlite
+/uploads
